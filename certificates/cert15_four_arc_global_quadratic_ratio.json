@@ -1,0 +1,70 @@
+{
+  "certificate": "cert15_four_arc_global_quadratic_ratio",
+  "checkpoints": [
+    {
+      "exceeds_half_d2": true,
+      "quadratic_ratio": {
+        "hi": "37038671/312500000",
+        "lo": "1185237471/10000000000"
+      },
+      "theta_over_pi_over_2": "1/16"
+    },
+    {
+      "exceeds_half_d2": true,
+      "quadratic_ratio": {
+        "hi": "540415057/5000000000",
+        "lo": "1080830113/10000000000"
+      },
+      "theta_over_pi_over_2": "1/8"
+    },
+    {
+      "exceeds_half_d2": true,
+      "quadratic_ratio": {
+        "hi": "516302057/5000000000",
+        "lo": "1032604113/10000000000"
+      },
+      "theta_over_pi_over_2": "3/16"
+    },
+    {
+      "exceeds_half_d2": true,
+      "quadratic_ratio": {
+        "hi": "984374/9765625",
+        "lo": "40319959/400000000"
+      },
+      "theta_over_pi_over_2": "1/4"
+    },
+    {
+      "exceeds_half_d2": true,
+      "quadratic_ratio": {
+        "hi": "995137339/10000000000",
+        "lo": "995137337/10000000000"
+      },
+      "theta_over_pi_over_2": "5/16"
+    },
+    {
+      "exceeds_half_d2": true,
+      "quadratic_ratio": {
+        "hi": "988544603/10000000000",
+        "lo": "988544601/10000000000"
+      },
+      "theta_over_pi_over_2": "3/8"
+    },
+    {
+      "exceeds_half_d2": true,
+      "quadratic_ratio": {
+        "hi": "49273269/500000000",
+        "lo": "492732689/5000000000"
+      },
+      "theta_over_pi_over_2": "7/16"
+    }
+  ],
+  "half_d2_at_pi_over_4": {
+    "hi": "98457167447/1000000000000",
+    "lo": "49228583723/500000000000"
+  },
+  "limit_at_theta_0": {
+    "hi": "791000839/5000000000",
+    "lo": "1582001677/10000000000"
+  },
+  "verified": true
+}

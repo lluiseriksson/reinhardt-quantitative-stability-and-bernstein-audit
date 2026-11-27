@@ -1,0 +1,19 @@
+{
+  "area_slope_magnitude": {
+    "hi": "27224432237/250000000000",
+    "lo": "108897728947/1000000000000"
+  },
+  "certificate": "cert05_six_arc_mixed_linear_dichotomy",
+  "convexity_formula": "A_mix''(v) = 8*sqrt(3) / (v * (v + 4)^2) > 0",
+  "density_slope_magnitude": {
+    "hi": "31436066561/1000000000000",
+    "lo": "24559427/781250000"
+  },
+  "v_max": {
+    "hi": "15013811417/40000000000",
+    "lo": "23459080339/62500000000"
+  },
+  "v_max_formula": "4*(4*sqrt(2) - 5)/7",
+  "verified": true,
+  "xue_competitive_v_radius_hi": "25989353/1000000000000"
+}

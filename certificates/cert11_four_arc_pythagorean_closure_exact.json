@@ -1,0 +1,54 @@
+{
+  "cases": [
+    {
+      "T_product_equals_neg_I": true,
+      "omega_rad": "44/25",
+      "pythagorean_triple": [
+        3,
+        4,
+        5
+      ],
+      "q0": "5/3",
+      "q1": "5/4",
+      "quadric_exact_match": true
+    },
+    {
+      "T_product_equals_neg_I": true,
+      "omega_rad": "224/169",
+      "pythagorean_triple": [
+        5,
+        12,
+        13
+      ],
+      "q0": "13/5",
+      "q1": "13/12",
+      "quadric_exact_match": true
+    },
+    {
+      "T_product_equals_neg_I": true,
+      "omega_rad": "444/289",
+      "pythagorean_triple": [
+        8,
+        15,
+        17
+      ],
+      "q0": "17/8",
+      "q1": "17/15",
+      "quadric_exact_match": true
+    },
+    {
+      "T_product_equals_neg_I": true,
+      "omega_rad": "636/625",
+      "pythagorean_triple": [
+        7,
+        24,
+        25
+      ],
+      "q0": "25/7",
+      "q1": "25/24",
+      "quadric_exact_match": true
+    }
+  ],
+  "certificate": "cert11_four_arc_pythagorean_closure_exact",
+  "verified": true
+}

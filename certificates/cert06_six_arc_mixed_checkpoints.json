@@ -1,0 +1,66 @@
+{
+  "cases": [
+    {
+      "delta_mix_excess": {
+        "hi": "66974609919/1000000000000",
+        "lo": "33487304959/500000000000"
+      },
+      "global_linear_lb": {
+        "hi": "10619441439/1000000000000",
+        "lo": "5309720719/500000000000"
+      },
+      "strict_convexity_verified": true,
+      "v_over_vmax": "1/10"
+    },
+    {
+      "delta_mix_excess": {
+        "hi": "1229955429/25000000000",
+        "lo": "49198217159/1000000000000"
+      },
+      "global_linear_lb": {
+        "hi": "9439503501/1000000000000",
+        "lo": "18879007/2000000000"
+      },
+      "strict_convexity_verified": true,
+      "v_over_vmax": "2/10"
+    },
+    {
+      "delta_mix_excess": {
+        "hi": "9040129721/250000000000",
+        "lo": "36160518883/1000000000000"
+      },
+      "global_linear_lb": {
+        "hi": "8259565563/1000000000000",
+        "lo": "4129782781/500000000000"
+      },
+      "strict_convexity_verified": true,
+      "v_over_vmax": "3/10"
+    },
+    {
+      "delta_mix_excess": {
+        "hi": "13071208813/500000000000",
+        "lo": "209139341/8000000000"
+      },
+      "global_linear_lb": {
+        "hi": "3539813813/500000000000",
+        "lo": "56637021/8000000000"
+      },
+      "strict_convexity_verified": true,
+      "v_over_vmax": "4/10"
+    },
+    {
+      "delta_mix_excess": {
+        "hi": "99263613/62500000000",
+        "lo": "1588217807/1000000000000"
+      },
+      "global_linear_lb": {
+        "hi": "589968969/500000000000",
+        "lo": "1179937937/1000000000000"
+      },
+      "strict_convexity_verified": true,
+      "v_over_vmax": "9/10"
+    }
+  ],
+  "certificate": "cert06_six_arc_mixed_checkpoints",
+  "verified": true
+}

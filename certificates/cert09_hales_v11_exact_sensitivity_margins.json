@@ -1,0 +1,22 @@
+{
+  "K_downward_margin_exact": "4261505011835240447971/20140705484722695060418500",
+  "all_6_auxiliary_box_guards_preserved": true,
+  "certificate": "cert09_hales_v11_exact_sensitivity_margins",
+  "det_cap_at_K0": {
+    "hi": "183883561987/1000000000000",
+    "lo": "91941780993/500000000000"
+  },
+  "det_cap_at_K_min": {
+    "hi": "91975158271/500000000000",
+    "lo": "183950316541/1000000000000"
+  },
+  "exact_feasible_K_max": "unbounded_above",
+  "exact_feasible_K_max_is_unbounded": true,
+  "exact_feasible_K_min": "46959602180349654400000/40281410969445390120837",
+  "exact_feasible_r_max_is_unbounded": true,
+  "exact_feasible_r_min": "11912668174415313643683/53911400000000000000000",
+  "hales_K0": "583/500",
+  "hales_r0": "2/9",
+  "r_downward_margin_exact": "608786430262177206853/485202600000000000000000",
+  "verified": true
+}

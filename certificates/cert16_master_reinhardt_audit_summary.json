@@ -1,0 +1,25 @@
+{
+  "certificate": "cert16_master_reinhardt_audit_summary",
+  "delta_oct": {
+    "hi": "451207091499/500000000000",
+    "lo": "902414182997/1000000000000"
+  },
+  "four_arc_curvature": {
+    "hi": "98457167447/500000000000",
+    "lo": "196914334893/1000000000000"
+  },
+  "four_arc_xue_theta_radius_hi": "4996188073/1000000000000",
+  "hales_v11_K_downward_margin": "4261505011835240447971/20140705484722695060418500",
+  "hales_v11_max_bernstein": "-12977579752000390297/84375000000000000000",
+  "hales_v6_min_bernstein": "23/768",
+  "six_arc_mixed_density_slope": {
+    "hi": "31436066561/1000000000000",
+    "lo": "24559427/781250000"
+  },
+  "six_arc_mixed_xue_v_radius_hi": "25989353/1000000000000",
+  "verified": true,
+  "xue_gap": {
+    "hi": "817003/1000000000000",
+    "lo": "408501/500000000000"
+  }
+}

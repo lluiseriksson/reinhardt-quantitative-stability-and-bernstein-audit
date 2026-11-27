@@ -1,0 +1,25 @@
+{
+  "K": "583/500",
+  "all_strictly_negative": true,
+  "argmax_multi_indices": [
+    [
+      0,
+      0,
+      1,
+      1
+    ]
+  ],
+  "certificate": "cert08_hales_v11_576_bernstein_exact",
+  "matches_hales_v11_verbatim": true,
+  "max_bernstein_coeff_exact": "-12977579752000390297/84375000000000000000",
+  "min_bernstein_coeff_exact": "-2942241609155101/225000000000000",
+  "multidegree": [
+    5,
+    5,
+    3,
+    3
+  ],
+  "num_coefficients": 576,
+  "r": "2/9",
+  "verified": true
+}

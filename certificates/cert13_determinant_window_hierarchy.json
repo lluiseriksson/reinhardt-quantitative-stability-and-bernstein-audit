@@ -1,0 +1,16 @@
+{
+  "certificate": "cert13_determinant_window_hierarchy",
+  "circle_limit_3_16": "3/16",
+  "hales_competitive_cap_9193_50000": "9193/50000",
+  "mixed_lower_bound_27_256": "27/256",
+  "octagon_det_S4": {
+    "hi": "1801960993/10000000000",
+    "lo": "56311281/312500000"
+  },
+  "seven_arc_det_S7": {
+    "hi": "1861080691/10000000000",
+    "lo": "186108069/1000000000"
+  },
+  "strict_ordering_verified": true,
+  "verified": true
+}

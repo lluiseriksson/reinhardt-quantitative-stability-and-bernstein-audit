@@ -1,0 +1,16 @@
+{
+  "all_strictly_positive": true,
+  "certificate": "cert10_hales_v6_5d_bernstein_exact",
+  "matches_hales_v6_23_over_768": true,
+  "max_bernstein_coeff_exact": "11/16",
+  "min_bernstein_coeff_exact": "23/768",
+  "multidegree": [
+    8,
+    4,
+    4,
+    2,
+    3
+  ],
+  "num_coefficients": 2700,
+  "verified": true
+}

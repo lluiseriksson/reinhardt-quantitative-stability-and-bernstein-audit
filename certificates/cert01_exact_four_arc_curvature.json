@@ -1,0 +1,13 @@
+{
+  "A_norm_d2_at_pi_over_4": {
+    "hi": "98457167447/500000000000",
+    "lo": "196914334893/1000000000000"
+  },
+  "certificate": "cert01_exact_four_arc_curvature",
+  "closed_form": "(340 - 132*sqrt(2) - (80 + 90*sqrt(2))*ln(2)) / 49",
+  "quadratic_taylor_coeff_half_d2": {
+    "hi": "98457167447/1000000000000",
+    "lo": "49228583723/500000000000"
+  },
+  "verified": true
+}

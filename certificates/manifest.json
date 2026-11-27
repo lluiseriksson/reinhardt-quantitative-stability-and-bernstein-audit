@@ -1,0 +1,88 @@
+{
+  "author": "Lluis Eriksson",
+  "certificate_count": 16,
+  "certificates": [
+    {
+      "bytes": 377,
+      "file": "cert01_exact_four_arc_curvature.json",
+      "sha256": "db663cc4aed0bdc70c6df6a46653ffc557595c9abfc18650eb02574b32f9d1a7"
+    },
+    {
+      "bytes": 563,
+      "file": "cert02_global_elementary_stability_constants.json",
+      "sha256": "74ec6b97a1fdc64b966c3d4be50ec419a4336600b51ee990de00a688ac0d5514"
+    },
+    {
+      "bytes": 3141,
+      "file": "cert03_four_arc_stability_checkpoints.json",
+      "sha256": "1c3c5b15a36dcd1724e2e3aae0f619e9cd0008ea3034843b196fe37da00d8862"
+    },
+    {
+      "bytes": 472,
+      "file": "cert04_xue_ceiling_and_stability_radius.json",
+      "sha256": "4939512729625debc6b5b8fa72d28762ca32d2d0bf0eb6151f6e2de3120c4442"
+    },
+    {
+      "bytes": 560,
+      "file": "cert05_six_arc_mixed_linear_dichotomy.json",
+      "sha256": "39fe8ae1822b22e873c2d1c1c45c01b79f1ce983f53b52f3842c34dc0923e99e"
+    },
+    {
+      "bytes": 1681,
+      "file": "cert06_six_arc_mixed_checkpoints.json",
+      "sha256": "74062a359a7e80abed2e4d8448eed5368cebc7c7a57009834e6aeec3ba118630"
+    },
+    {
+      "bytes": 3081,
+      "file": "cert07_regular_walk_density_and_determinant_spectrum.json",
+      "sha256": "d3f550a08c642f8c65818cb6da5c8cb215b0e1e1b1fb612ce247dfcd20f62136"
+    },
+    {
+      "bytes": 486,
+      "file": "cert08_hales_v11_576_bernstein_exact.json",
+      "sha256": "e919ab1ec48ae15ef04a8a5b73cb1f406ba2a5a70c25c612f422d5e119014b37"
+    },
+    {
+      "bytes": 839,
+      "file": "cert09_hales_v11_exact_sensitivity_margins.json",
+      "sha256": "0de2b9d1ca66b17a3c1bc1afd253d2fc2ef4bcd05ebd9c8ec87f19aca5ead32d"
+    },
+    {
+      "bytes": 318,
+      "file": "cert10_hales_v6_5d_bernstein_exact.json",
+      "sha256": "81a1a772f5af8aea2d2adb5b563ea4d421c67cb4705f5b66bbe400c6bff956fa"
+    },
+    {
+      "bytes": 1011,
+      "file": "cert11_four_arc_pythagorean_closure_exact.json",
+      "sha256": "7e6a84fc63516cf2942189b6872a955ba5471a6094e80326e7f0afdae5652b9f"
+    },
+    {
+      "bytes": 515,
+      "file": "cert12_g_monotonicity_exact_derivative.json",
+      "sha256": "67d8b16a527177059f89c254b869c323fbf9341ce93e606d867e0ce8e7a5b4c2"
+    },
+    {
+      "bytes": 430,
+      "file": "cert13_determinant_window_hierarchy.json",
+      "sha256": "4d54afc789c4ba88be49fc4d52a705c8023527590479896c8c63ca1bdf7fd2e2"
+    },
+    {
+      "bytes": 467,
+      "file": "cert14_octagon_control_invariants.json",
+      "sha256": "52324bc77a3a3ff7b00f04aa2bcea6983a4fb96a5ff753f48f8291836dd209d3"
+    },
+    {
+      "bytes": 1651,
+      "file": "cert15_four_arc_global_quadratic_ratio.json",
+      "sha256": "fff7f25091008f84d516601c898556629bb23ec7b4dc7f22e3e278afb03fdbe2"
+    },
+    {
+      "bytes": 807,
+      "file": "cert16_master_reinhardt_audit_summary.json",
+      "sha256": "47c9d261ddcf15b1cfcee4952407c3b9e960d37fc42d2accfa03178e3a56cb18"
+    }
+  ],
+  "paper": "Paper 119: Quantitative Stability of the Smoothed Regular Octagon, Exact Linear-vs-Quadratic Perturbation Dichotomy, and Independent Zero-Float Bernstein Certification for the Reinhardt Conjecture",
+  "zero_float_policy": true
+}

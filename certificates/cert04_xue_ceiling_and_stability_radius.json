@@ -1,0 +1,16 @@
+{
+  "certificate": "cert04_xue_ceiling_and_stability_radius",
+  "certified_q_bar_radius_hi": "709063883/200000000000",
+  "certified_theta_radius_rad_hi": "4996188073/1000000000000",
+  "delta_oct": {
+    "hi": "451207091499/500000000000",
+    "lo": "902414182997/1000000000000"
+  },
+  "strictly_below_0_005_rad": true,
+  "verified": true,
+  "xue_ceiling_Cstar_over_2": "180483/200000",
+  "xue_gap": {
+    "hi": "817003/1000000000000",
+    "lo": "408501/500000000000"
+  }
+}

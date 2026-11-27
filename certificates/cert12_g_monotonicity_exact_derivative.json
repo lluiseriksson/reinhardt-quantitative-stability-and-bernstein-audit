@@ -1,0 +1,28 @@
+{
+  "certificate": "cert12_g_monotonicity_exact_derivative",
+  "checkpoints": [
+    {
+      "g_s": "5/16",
+      "s": "1"
+    },
+    {
+      "g_s": "112400/388311",
+      "s": "11/10"
+    },
+    {
+      "g_s": "3925/14553",
+      "s": "6/5"
+    },
+    {
+      "g_s": "139600/552851",
+      "s": "13/10"
+    },
+    {
+      "g_s": "4825/20328",
+      "s": "7/5"
+    }
+  ],
+  "degree_4_six_point_identity_verified": true,
+  "derivative_numerator_polynomial": "-(4*s^4 + 8*s^3 + 8*s^2 + 9*s + 3)",
+  "verified": true
+}
